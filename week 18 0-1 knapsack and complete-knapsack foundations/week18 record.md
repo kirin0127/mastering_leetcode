@@ -1,14 +1,14 @@
 # Week 18 Record
 
-| Date | Problem | Type | Solved Independently | Should Solve Again | What I Learned Today |
-| --- | --- | --- | --- | --- | --- |
-| 2026-11-30 | [Kama 46. 0/1 Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%8001%E8%83%8C%E5%8C%85-1.md) | Dynamic Programming / 0/1 Knapsack |  |  |  |
-| 2026-12-01 | [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Dynamic Programming / 0/1 Knapsack / Subset Sum |  |  |  |
-| 2026-12-02 | [1049. Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | Dynamic Programming / 0/1 Knapsack / Partition |  |  |  |
-| 2026-12-03 | [494. Target Sum](https://leetcode.com/problems/target-sum/) | Dynamic Programming / 0/1 Knapsack / Subset Sum |  |  |  |
-| 2026-12-04 | [474. Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Dynamic Programming / 2D Capacity Knapsack |  |  |  |
-| 2026-12-05 | [Kama 52. Complete Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%E5%AE%8C%E5%85%A8%E8%83%8C%E5%8C%85.md) | Dynamic Programming / Complete Knapsack |  |  |  |
-| 2026-12-06 | Sunday targeted review (Day126) | Review |  |  | Compare two-dimensional and one-dimensional knapsack; explain capacity iteration direction. Use flagged problems if a coding review is needed. |
+| Day | Date | Problem | Type | Solved Independently | Should Solve Again | What I Learned Today |
+| --- | --- | --- | --- | --- | --- | --- |
+| Day120 | 2026-11-30 | [Kama 46. 0/1 Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%8001%E8%83%8C%E5%8C%85-1.md) | Dynamic Programming / 0/1 Knapsack |  |  |  |
+| Day121 | 2026-12-01 | [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Dynamic Programming / 0/1 Knapsack / Subset Sum |  |  |  |
+| Day122 | 2026-12-02 | [1049. Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | Dynamic Programming / 0/1 Knapsack / Partition |  |  |  |
+| Day123 | 2026-12-03 | [494. Target Sum](https://leetcode.com/problems/target-sum/) | Dynamic Programming / 0/1 Knapsack / Subset Sum |  |  |  |
+| Day124 | 2026-12-04 | [474. Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Dynamic Programming / 2D Capacity Knapsack |  |  |  |
+| Day125 | 2026-12-05 | [Kama 52. Complete Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%E5%AE%8C%E5%85%A8%E8%83%8C%E5%8C%85.md) | Dynamic Programming / Complete Knapsack |  |  |  |
+| Day126 | 2026-12-06 | Sunday targeted review | Review |  |  | Compare two-dimensional and one-dimensional knapsack; explain capacity iteration direction. Use flagged problems if a coding review is needed. |
 
 <br>
 
