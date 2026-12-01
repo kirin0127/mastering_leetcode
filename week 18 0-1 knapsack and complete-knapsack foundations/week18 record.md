@@ -2,8 +2,8 @@
 
 | Day | Date | Problem | Type | Solved Independently | Should Solve Again | What I Learned Today |
 | --- | --- | --- | --- | --- | --- | --- |
-| Day120 | 2026-11-30 | [Kama 46. 0/1 Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%8001%E8%83%8C%E5%8C%85-1.md) | Dynamic Programming / 0/1 Knapsack |  |  |  |
-| Day121 | 2026-12-01 | [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Dynamic Programming / 0/1 Knapsack / Subset Sum |  |  |  |
+| Day120 | 2026-11-30 | [Kama 46. 0/1 Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%8001%E8%83%8C%E5%8C%85-1.md) | Dynamic Programming / 0/1 Knapsack | No | Yes | 只想到用backtracking，但是效能太差 |
+| Day121 | 2026-12-01 | [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Dynamic Programming / 0/1 Knapsack / Subset Sum | No | Yes | 想不出來，就算看完AI解釋還是一知半解 |
 | Day122 | 2026-12-02 | [1049. Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | Dynamic Programming / 0/1 Knapsack / Partition |  |  |  |
 | Day123 | 2026-12-03 | [494. Target Sum](https://leetcode.com/problems/target-sum/) | Dynamic Programming / 0/1 Knapsack / Subset Sum |  |  |  |
 | Day124 | 2026-12-04 | [474. Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Dynamic Programming / 2D Capacity Knapsack |  |  |  |
