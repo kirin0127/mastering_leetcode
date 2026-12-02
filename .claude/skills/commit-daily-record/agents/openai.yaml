@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit Daily Record"
+  short_description: "Commit and push today's record as day N"
+  default_prompt: "Use $commit-daily-record to commit and push today's record."
