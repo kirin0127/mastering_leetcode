@@ -8,7 +8,6 @@
 | Day123 | 2026-12-03 | [494. Target Sum](https://leetcode.com/problems/target-sum/) | Dynamic Programming / 0/1 Knapsack / Subset Sum | No | Yes | 還是想不出來 |
 | Day124 | 2026-12-04 | [474. Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Dynamic Programming / 2D Capacity Knapsack | No | Yes | AI大略提點後有感覺大概怎麼解，不過在loop dp的時候常常迴圈條件搞錯 |
 | Day125 | 2026-12-05 | [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Dynamic Programming / Complete Knapsack / Combination Count | No | Yes | 還是看了AI才解答 |
-| Day126 | 2026-12-06 | Sunday targeted review | Review |  |  | Compare two-dimensional and one-dimensional knapsack; explain capacity iteration direction. Use flagged problems if a coding review is needed. |
 
 <br>
 
