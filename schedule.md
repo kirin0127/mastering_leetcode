@@ -249,19 +249,19 @@ boolean hasCycle(ListNode head)
 | 122 | 2026-12-02 | Wed | 1 Medium | [1049. Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/)<br>Perspective: Transform stone cancellation into two groups with the smallest sum difference. |
 | 123 | 2026-12-03 | Thu | 1 Medium | [494. Target Sum](https://leetcode.com/problems/target-sum/)<br>Perspective: Know the subset-sum transformation; compare with memoized plus/minus recursion. |
 | 124 | 2026-12-04 | Fri | 1 Medium | [474. Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/)<br>Perspective: Understand two resource capacities and descending updates for both. |
-| 125 | 2026-12-05 | Sat | 1 Kamacoder (unrated) | [Kama 52. Complete Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%E5%AE%8C%E5%85%A8%E8%83%8C%E5%8C%85.md)<br>Perspective: Know both two-dimensional and one-dimensional complete-knapsack DP; explain ascending capacity updates. |
+| 125 | 2026-12-05 | Sat | 1 Medium | [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/)<br>Perspective: Count combinations with coin-first iteration; contrast with ordered sequences. |
 | 126 | 2026-12-06 | Sun | Targeted review | Compare two-dimensional and one-dimensional knapsack; explain capacity iteration direction. Use flagged problems if a coding review is needed. |
 
 ## Week 19 · 2026-12-07–2026-12-13 — Complete and bounded knapsack
 
 | Day | Date | Weekdays | Workload | Problems and perspectives |
 | --- | --- | --- | --- | --- |
-| 127 | 2026-12-07 | Mon | 1 Medium | [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/)<br>Perspective: Count combinations with coin-first iteration; contrast with ordered sequences. |
-| 128 | 2026-12-08 | Tue | 1 Medium | [377. Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/)<br>Perspective: Count ordered sequences with target-first iteration; contrast with Coin Change II. |
-| 129 | 2026-12-09 | Wed | 1 Medium | [322. Coin Change](https://leetcode.com/problems/coin-change/)<br>Perspective: Compare minimum-count DP with BFS over reachable amounts. |
-| 130 | 2026-12-10 | Thu | 1 Medium | [279. Perfect Squares](https://leetcode.com/problems/perfect-squares/)<br>Perspective: Compare minimum-count DP with BFS; number-theoretic shortcuts are optional. |
-| 131 | 2026-12-11 | Fri | 1 Medium | [139. Word Break](https://leetcode.com/problems/word-break/)<br>Perspective: Compare prefix DP with memoized segmentation; explain why naive recursion repeats work. |
-| 132 | 2026-12-12 | Sat | 1 Kamacoder (unrated) | [Kama 56. Multiple Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%E5%A4%9A%E9%87%8D%E8%83%8C%E5%8C%85.md)<br>Perspective: Understand bounded counts and conversion to 0/1 items; binary grouping is an optional optimization. |
+| 127 | 2026-12-07 | Mon | 1 Medium | [377. Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/)<br>Perspective: Count ordered sequences with target-first iteration; contrast with Coin Change II. |
+| 128 | 2026-12-08 | Tue | 1 Medium | [322. Coin Change](https://leetcode.com/problems/coin-change/)<br>Perspective: Compare minimum-count DP with BFS over reachable amounts. |
+| 129 | 2026-12-09 | Wed | 1 Medium | [279. Perfect Squares](https://leetcode.com/problems/perfect-squares/)<br>Perspective: Compare minimum-count DP with BFS; number-theoretic shortcuts are optional. |
+| 130 | 2026-12-10 | Thu | 1 Medium | [139. Word Break](https://leetcode.com/problems/word-break/)<br>Perspective: Compare prefix DP with memoized segmentation; explain why naive recursion repeats work. |
+| 131 | 2026-12-11 | Fri | 1 Kamacoder (unrated) | [Kama 56. Multiple Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%E5%A4%9A%E9%87%8D%E8%83%8C%E5%8C%85.md)<br>Perspective: Understand bounded counts and conversion to 0/1 items; binary grouping is an optional optimization. |
+| 132 | 2026-12-12 | Sat | 1 Hard | [2585. Number of Ways to Earn Points](https://leetcode.com/problems/number-of-ways-to-earn-points/)<br>Perspective: Count ways to reach the exact target when each type has a limited supply. Compare its transition with Coin Change II. |
 | 133 | 2026-12-13 | Sun | Targeted review | Explain combinations versus permutations, bounded counts, and segmentation states. Use flagged problems if a coding review is needed. |
 
 ## Week 20 · 2026-12-14–2026-12-20 — Robber and stock DP
@@ -350,7 +350,9 @@ boolean hasCycle(ListNode head)
 
 ## Scope and timing
 
-This lean plan follows the [leetcode-master README's main curriculum](https://github.com/youngyangyang04/leetcode-master/blob/master/README.md), as checked on September 7, 2026. It covers all 129 distinct numbered LeetCode entries linked directly there, plus the three tree traversals and the linked-list intersection equivalent (LC 160). It also covers the 25 distinct numbered Kamacoder entries and the three knapsack exercises linked from theory articles (Kama 46, 52, and 56).
+This lean plan follows the [leetcode-master README's main curriculum](https://github.com/youngyangyang04/leetcode-master/blob/master/README.md), as checked on September 7, 2026. It covers all 129 distinct numbered LeetCode entries linked directly there, plus the three tree traversals and the linked-list intersection equivalent (LC 160). It also covers the 25 distinct numbered Kamacoder entries and Kama 46. LC 518 was completed on Day 125 in place of Kama 52, and LC 2585 adds a bounded-knapsack counting problem on Day 132.
+
+Optional theory exercises include [Kama 52. Complete Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%E5%AE%8C%E5%85%A8%E8%83%8C%E5%8C%85.md) and [Kama 56. Multiple Knapsack](https://github.com/youngyangyang04/leetcode-master/blob/master/problems/%E8%83%8C%E5%8C%85%E9%97%AE%E9%A2%98%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%E5%A4%9A%E9%87%8D%E8%83%8C%E5%8C%85.md).
 
 Weeks 1–5 are treated as already covered for first-pass counting; a scheduled historical exercise is not proof of mastery. Use the record files to decide which need another attempt.
 
@@ -358,9 +360,9 @@ Weeks 1–5 are treated as already covered for first-pass counting; a scheduled 
 | --- | --- |
 | 35 distinct Easy problems + 1 Easy review | 13 |
 | 69 distinct Medium problems | 69 |
-| 11 distinct Hard problems | 11 |
-| 28 distinct Kamacoder exercises | 28 |
-| Total | 121 across Weeks 6–26 |
+| 12 distinct Hard problems | 12 |
+| 26 distinct Kamacoder exercises | 26 |
+| Total | 120 across Weeks 6–26 |
 
 Unlike the previous April plan, this version does not retain every supplementary exercise. It omits duplicate LeetCode counterparts for the Kamacoder graph exercises, supplementary tree variants and warm-ups, separately scheduled alternate implementations, automatic repeat sets, and the two fixed final-consolidation weeks. Historical stretch notes in Weeks 1–5 remain historical; they do not add mandatory future assignments. The scope is the main README curriculum, not every problem linked inside every article or every file in the repository.
 
