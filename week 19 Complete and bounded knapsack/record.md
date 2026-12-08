@@ -2,7 +2,7 @@
 
 | Day | Date | Problem | Type | Solved Independently | Should Solve Again | What I Learned Today |
 | --- | --- | --- | --- | --- | --- | --- |
-| Day127 | 2026-12-07 | [377. Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/) | Dynamic Programming / Complete Knapsack / Ordered Count |  |  |  |
+| Day127 | 2026-12-07 | [377. Combination Sum IV](https://leetcode.com/problems/combination-sum-iv/) | Dynamic Programming / Complete Knapsack / Ordered Count | No | Yes | dp真的很玄，原本上禮拜感覺弄懂了，這題還是想不出來 |
 | Day128 | 2026-12-08 | [322. Coin Change](https://leetcode.com/problems/coin-change/) | Dynamic Programming / Complete Knapsack / Minimum Count |  |  |  |
 | Day129 | 2026-12-09 | [279. Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Dynamic Programming / Complete Knapsack / Minimum Count |  |  |  |
 | Day130 | 2026-12-10 | [139. Word Break](https://leetcode.com/problems/word-break/) | Dynamic Programming / String Segmentation |  |  |  |
