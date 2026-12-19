@@ -8,8 +8,8 @@
 | Day137 | 2026-12-17 | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Dynamic Programming / Greedy / Stock | No | Yes | 一開始想用Greedy，但也一直失敗。 dp解法還是依舊很玄 |
 | Day137 | 2026-12-17 | [674. Longest Continuous Increasing Subsequence](https://leetcode.com/problems/longest-continuous-increasing-subsequence/) | Dynamic Programming / Subarray | Yes | Yes | 有自己寫出來，不過還是想不到dp，結果問AI他說其實我的解法就是dp，只是沒有用array存 |
 | Day137 | 2026-12-17 | [1207. Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) (review) | Hash Table | Yes | No | 突然插一題Hash Table@@ |
-| Day138 | 2026-12-18 | [123. Best Time to Buy and Sell Stock III](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) | Dynamic Programming / Stock / State Machine |  |  |  |
-| Day139 | 2026-12-19 | [188. Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | Dynamic Programming / Stock / State Machine |  |  |  |
+| Day138 | 2026-12-18 | [123. Best Time to Buy and Sell Stock III](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) | Dynamic Programming / Stock / State Machine | No | Yes | 想不出來 |
+| Day139 | 2026-12-19 | [188. Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | Dynamic Programming / Stock / State Machine | No | Yes | leetcode123的延伸 |
 
 ## Sunday Review · 2026-12-20 (Day140)
 
