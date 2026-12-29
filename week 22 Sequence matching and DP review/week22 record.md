@@ -3,7 +3,7 @@
 | Day | Date | Problem | Type | Solved Independently | Should Solve Again | What I Learned Today |
 | --- | --- | --- | --- | --- | --- | --- |
 | Day148 | 2026-12-28 | [718. Maximum Length of Repeated Subarray](https://leetcode.com/problems/maximum-length-of-repeated-subarray/) | Dynamic Programming / Contiguous Subarray | No | Yes | 請AI給提示後還是寫不太出來，提示是說這題是leetcode674的延伸 |
-| Day149 | 2026-12-29 | [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Dynamic Programming / Longest Common Subsequence | | | |
+| Day149 | 2026-12-29 | [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Dynamic Programming / Longest Common Subsequence | No | Yes | 原本以為是某種變化題型，結果還是沒過，還被AI嗆解法很creative |
 | Day150 | 2026-12-30 | [1035. Uncrossed Lines](https://leetcode.com/problems/uncrossed-lines/) | Dynamic Programming / Longest Common Subsequence | | | |
 | Day151 | 2026-12-31 | [63. Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) (review) | Dynamic Programming / Grid DP | | | |
 | Day152 | 2027-01-01 | [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (review) | Dynamic Programming / 0/1 Knapsack | | | |
