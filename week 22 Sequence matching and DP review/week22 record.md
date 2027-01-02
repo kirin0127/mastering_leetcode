@@ -7,7 +7,7 @@
 | Day150 | 2026-12-30 | [1035. Uncrossed Lines](https://leetcode.com/problems/uncrossed-lines/) | Dynamic Programming / Longest Common Subsequence | Yes | No | 和昨天同一個概念，換個皮而已 |
 | Day151 | 2026-12-31 | [63. Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) (review) | Dynamic Programming / Grid DP | Yes | No | 順利解出 |
 | Day152 | 2027-01-01 | [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) (review) | Dynamic Programming / 0/1 Knapsack | No | Yes | 看來我當初0/1 knapsack都是用背的 |
-| Day153 | 2027-01-02 | [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/) (review) | Dynamic Programming / Complete Knapsack | | | |
+| Day153 | 2027-01-02 | [518. Coin Change II](https://leetcode.com/problems/coin-change-ii/) (review) | Dynamic Programming / Complete Knapsack | Yes | No | 依稀有點印象，畢竟是複習題，但還是沒有直接寫出來，有用紙筆推演一下才確定 |
 | Day154 | 2027-01-03 | [198. House Robber](https://leetcode.com/problems/house-robber/) (review) | Dynamic Programming / Linear DP | | | |
 
 ## Sunday Review · 2027-01-03 (Day154)
